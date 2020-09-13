@@ -13,6 +13,9 @@
 |  tag |  boolean |  unique |
 | id  |  integer |  primary key |
 | tag_id  | integer  | not null |
+| body  | string  | not null |
+| title  | string  | not null |
+| Date  | integer/date  | not null |
 
 > belongs_to notebook, has_many tags
 
