@@ -13,7 +13,6 @@
 |  tag |  boolean |  unique |
 | id  |  integer |  primary key |
 | tag_id  | integer  | not null |
-|  notebook_id | integer  | not null |
 
 > belongs_to notebook, has_many tags
 
