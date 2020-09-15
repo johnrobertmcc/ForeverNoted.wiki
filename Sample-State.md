@@ -46,3 +46,12 @@ entities: {
 
 
 }
+
+  ui: {
+    loading: true/false,
+    darkmode: true/false
+  },
+  errors: {
+    note: ["note cannot have two tags", "note must have a title", "note must have a date"], 
+  },
+}
