@@ -45,10 +45,12 @@
 | id  | integer  | not null |
 | user_id  |  integer | not null  |
 | name  |  string | not null  |
+> belongs_to notes
 
 ## note_tags
+|Column | Data   |  Details |
+|---|---|---|
 | note_id  |  integer |  primary key |
 | tag_id  | integer  | not null |
 | id  | integer  | not null |
 
-> belongs_to notes
