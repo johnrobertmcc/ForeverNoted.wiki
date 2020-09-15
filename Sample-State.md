@@ -1,4 +1,4 @@
-
+```
 entities: {
 
 
@@ -54,4 +54,7 @@ entities: {
   errors: {
     note: ["note cannot have two tags", "note must have a title", "note must have a date"], 
   },
+
 }
+
+```
