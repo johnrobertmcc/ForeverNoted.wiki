@@ -18,7 +18,7 @@
 | tag_id  | integer  | not null |
 | body  | string  | not null |
 | title  | string  | not null |
-| Date  | integer/date  | not null |
+| date  | integer/date  | not null |
 
 > belongs_to notebook, belongs_to user, has_one tag
 
@@ -29,7 +29,7 @@
 |---|---|---|
 | id  |  integer | not null  |
 |  note_id | integer  | null allowed |
-
+|  title | string  | null allowed |
 > has_many notes, belongs_to user
 
 ## Tags
