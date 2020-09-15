@@ -45,8 +45,6 @@ entities: {
       }
 
 
-}
-
   ui: {
     loading: true/false,
     darkmode: true/false
