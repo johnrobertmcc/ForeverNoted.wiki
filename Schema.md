@@ -6,6 +6,9 @@
 |  username |  string |  unique, indexed, not null |
 |  password_digest | string  | not null  |  
 |  session_token |  string | not null, indexed  |  
+| note_id |  integer | not null, indexed  |  
+| notebook_id |  integer | not null, indexed  |  
+
 
 ## Notes
 |Column | Data   |  Details |
@@ -17,7 +20,7 @@
 | title  | string  | not null |
 | Date  | integer/date  | not null |
 
-> belongs_to notebook, has_many tags
+> belongs_to notebook, belongs_to user, has_one tag
 
 
 
@@ -27,7 +30,7 @@
 | id  |  integer | not null  |
 |  note_id | integer  | null allowed |
 
-> has_many notes
+> has_many notes, belongs_to user
 
 ## Tags
 |Column | Data   |  Details |
