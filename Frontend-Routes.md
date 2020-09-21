@@ -21,7 +21,7 @@
 *  /notes
 *      ° note index
        ° sidebar component
-       ° Rich Text Editing component
+       ° Rich Text Editing component (https://github.com/mkhstar/suneditor-react)
        
 
 *  /notebooks
