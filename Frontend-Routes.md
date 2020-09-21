@@ -20,15 +20,13 @@
 
 *  /notes
 *      ° note index
-
-*  /notes/:note_id
-*       ° specific note
+       ° sidebar component
+       ° Rich Text Editing component
+       
 
 *  /notebooks
 *      ° notebook index
+       ° sidebar component
 
 *  /notebooks/:notebook_id/notes
 *      ° displays all notes of specified notebook
-
-*  /notebooks/:notebook_id/notes/:note_id
-*      °  displays specific note of specified notebook
