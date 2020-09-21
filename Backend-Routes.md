@@ -9,6 +9,7 @@
 
 ## notes
 * POST /api/notes - creates a new note
+* GET /api/notes - creates a new note
 * GET /api/notes/:id - retrieves specified note
 * DELETE /api/notes/:id - removes specified note
 * PATCH /api/notes/:id - updates specific note
@@ -16,14 +17,13 @@
 ## notebooks
 * POST /api/notebooks - creates a new notebook on the notebook index
 * GET /api/notebooks/:id - retrieves information about the notebook
+* GET /api/notebooks/:notebook_id/notes
 * DELETE /api/notebooks/:id - deletes the specific notebook (and all notes within)
 * PATCH /api/notebooks/:id - updates the notebook
 
 
 ## tags
-* POST /api/notes/:note_id/tags - makes a new tag for the specified note
-* POST /api/notes/:notebook_id/tags - makes a new tag for the specified notebook
-* DELETE /api/notes/:notebook_id/tags - removes the tag from the specified notebook
-* DELETE /api/notes/:note_id/tags - removes the tag fromt he specified note
-* GET /api/notes/:note_id/tags - retrieves the title of the note
+* POST /api/tags/:note_id/ - makes a new tag for the specified note
+* DELETE /api/tags/:note_id/ - removes the tag fromt he specified note
+* GET /api/tags/:note_id/ - retrieves the title of the note
 
